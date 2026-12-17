@@ -3,7 +3,7 @@
 #  - Set version number in project() (kills a warning, together with the above)
 #  - Comment out the two add_test() calls as they are set in the SixTrack test CMake instead
 
-cmake_minimum_required(VERSION 3.27 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.3 FATAL_ERROR)
 set(CMAKE_ALLOW_LOOSE_LOOP_CONSTRUCTS ON)
 
 project(zlib LANGUAGES C VERSION "1.2.11")
